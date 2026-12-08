@@ -18,7 +18,7 @@ export const portfolio = {
   site: {
     title: "José Luis Farías | Portafolio",
     description:
-      "Líder Técnico de Sistemas e Infraestructura y Desarrollador Full Stack. Más de 10 años construyendo, operando y asegurando sistemas para el sector público y privado: arquitectura, código, servidores y equipo.",
+      "Líder Técnico de Sistemas e Infraestructura y Desarrollador Full Stack. Construyo, opero y aseguro sistemas para el sector público y privado: arquitectura, código, servidores y equipo.",
     locale: "es_MX",
     ogImage: "og.png",
   },
@@ -28,7 +28,7 @@ export const portfolio = {
     title:
       "Líder Técnico de Sistemas e Infraestructura | Desarrollador Full Stack",
     tagline:
-      "Más de 10 años construyendo, operando y asegurando sistemas para el sector público y privado: arquitectura, código, servidores y equipo.",
+      "Construyo, opero y aseguro sistemas para el sector público y privado: arquitectura, código, servidores y equipo.",
     location: "Xalapa, Veracruz",
     avatarPath: "avatar.webp",
     resumePath: "cv/CV_Jose_Luis_Farias.pdf",
