@@ -1,5 +1,6 @@
 ---
 import { portfolio } from "@/data/portfolio";
+import { withBase } from "@/lib/seo";
 import SectionHeading from "./SectionHeading.astro";
 import Icon from "./Icon.astro";
 import {
@@ -11,6 +12,8 @@ import {
   ServerStackIcon,
   UserGroupIcon,
 } from "@hugeicons/core-free-icons";
+
+const avatarHref = withBase(portfolio.person.avatarPath);
 
 const iconMap = {
   users: UserGroupIcon,
@@ -28,7 +31,7 @@ const iconMap = {
       <SectionHeading>Sobre mí</SectionHeading>
     </div>
 
-    <div class="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-14">
+    <div class="grid items-start gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-14">
       <div data-reveal class="space-y-5 text-lg leading-relaxed text-muted-foreground md:text-xl">
         {
           portfolio.about.paragraphs.map((paragraph) => (
@@ -41,8 +44,28 @@ const iconMap = {
         </p>
       </div>
 
-      <div data-reveal class="border-2 border-foreground bg-mist p-6 md:p-8">
-        <p class="font-display text-2xl text-ember">Fortalezas</p>
+      <div data-reveal class="mx-auto w-44 sm:w-56 lg:mx-0 lg:w-full lg:max-w-[300px]">
+        <div class="relative">
+          <div class="absolute -inset-3 translate-x-5 translate-y-5 bg-coral/85" aria-hidden="true"></div>
+          <div
+            class="absolute -inset-3 -translate-x-5 -translate-y-5 border-2 border-foreground"
+            aria-hidden="true"
+          >
+          </div>
+          <div class="relative aspect-square overflow-hidden bg-mist">
+            <img
+              src={avatarHref}
+              alt={`Retrato de ${portfolio.person.name}`}
+              width="300"
+              height="300"
+              decoding="async"
+              loading="lazy"
+              draggable="false"
+              class="pointer-events-none h-full w-full select-none object-cover object-[center_20%]"
+            />
+          </div>
+        </div>
+        <p class="mt-8 font-display text-2xl text-ember">Fortalezas</p>
         <p class="mt-2 text-sm text-muted-foreground">
           Capacidad operativa de extremo a extremo: arquitectura, código, servidores y equipo.
         </p>

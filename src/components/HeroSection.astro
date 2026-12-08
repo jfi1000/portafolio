@@ -5,7 +5,6 @@ import { DocumentAttachmentIcon, ArrowDown01Icon } from "@hugeicons/core-free-ic
 import Icon from "./Icon.astro";
 
 const resumeHref = withBase(portfolio.person.resumePath);
-const avatarHref = withBase(portfolio.person.avatarPath);
 const projectsHref = `${withBase("")}#proyectos`;
 const [firstName, ...rest] = portfolio.person.name.split(" ");
 const lastNames = rest.join(" ");
@@ -20,80 +19,54 @@ const lastNames = rest.join(" ");
   <div
     class="relative mx-auto flex min-h-[calc(100svh-3.5rem)] max-w-6xl flex-col justify-center gap-10 px-6 py-14 md:px-8 md:py-20"
   >
-    <div class="grid items-center gap-10 md:grid-cols-[1.25fr_0.75fr] md:gap-14">
-      <div class="min-w-0 max-w-4xl">
-        <div
-          class="hero-reveal mb-5 flex items-center gap-3 text-sm font-semibold text-hero-foreground/80"
-          style="--reveal-delay: 40ms"
-        >
-          <span class="h-3 w-3 bg-coral" aria-hidden="true"></span>
-          {portfolio.person.location}
-        </div>
-
-        <h1
-          class="hero-reveal font-display text-[clamp(2.4rem,9vw,5.2rem)] leading-[0.92] tracking-[-0.02em]"
-          style="--reveal-delay: 110ms"
-        >
-          {firstName}{" "}
-          <span class="text-coral">{lastNames}</span>
-        </h1>
-
-        <p
-          class="hero-reveal mt-5 max-w-[40ch] text-lg font-bold leading-snug text-hero-foreground md:text-2xl"
-          style="--reveal-delay: 160ms"
-        >
-          {portfolio.person.title}
-        </p>
-
-        <p
-          class="hero-reveal mt-5 max-w-[55ch] text-base leading-relaxed text-hero-foreground/82 md:text-lg"
-          style="--reveal-delay: 210ms"
-        >
-          {portfolio.person.tagline}
-        </p>
-
-        <div class="hero-reveal mt-8 flex flex-wrap gap-3" style="--reveal-delay: 260ms">
-          <a
-            href={projectsHref}
-            class="pressable group inline-flex min-h-11 items-center gap-2 bg-coral px-5 py-2.5 text-sm font-bold text-ink transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hero-foreground"
-          >
-            <Icon icon={ArrowDown01Icon} class="h-4 w-4" strokeWidth={2} />
-            Ver proyectos
-          </a>
-          <a
-            href={resumeHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="pressable inline-flex min-h-11 items-center gap-2 border border-hero-foreground/45 bg-hero-background/30 px-5 py-2.5 text-sm font-bold text-hero-foreground transition-colors duration-150 hover:border-hero-foreground hover:bg-hero-foreground hover:text-hero-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hero-foreground"
-          >
-            <Icon icon={DocumentAttachmentIcon} class="h-4 w-4" strokeWidth={2} />
-            Descargar CV
-          </a>
-        </div>
+    <div class="max-w-4xl">
+      <div
+        class="hero-reveal mb-5 flex items-center gap-3 text-sm font-semibold text-hero-foreground/80"
+        style="--reveal-delay: 40ms"
+      >
+        <span class="h-3 w-3 bg-coral" aria-hidden="true"></span>
+        {portfolio.person.location}
       </div>
 
-      <div
-        class="hero-reveal relative mx-auto w-44 sm:w-56 md:w-full md:max-w-[330px]"
-        style="--reveal-delay: 280ms"
+      <h1
+        class="hero-reveal font-display text-[clamp(2.4rem,9vw,5.2rem)] leading-[0.92] tracking-[-0.02em]"
+        style="--reveal-delay: 110ms"
       >
-        <div class="absolute -inset-3 translate-x-5 translate-y-5 bg-coral/85" aria-hidden="true"></div>
-        <div
-          class="absolute -inset-3 -translate-x-5 -translate-y-5 border border-hero-foreground/45"
-          aria-hidden="true"
+        {firstName}{" "}
+        <span class="text-coral">{lastNames}</span>
+      </h1>
+
+      <p
+        class="hero-reveal mt-5 max-w-[40ch] text-lg font-bold leading-snug text-hero-foreground md:text-2xl"
+        style="--reveal-delay: 160ms"
+      >
+        {portfolio.person.title}
+      </p>
+
+      <p
+        class="hero-reveal mt-5 max-w-[55ch] text-base leading-relaxed text-hero-foreground/82 md:text-lg"
+        style="--reveal-delay: 210ms"
+      >
+        {portfolio.person.tagline}
+      </p>
+
+      <div class="hero-reveal mt-8 flex flex-wrap gap-3" style="--reveal-delay: 260ms">
+        <a
+          href={projectsHref}
+          class="pressable group inline-flex min-h-11 items-center gap-2 bg-coral px-5 py-2.5 text-sm font-bold text-ink transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hero-foreground"
         >
-        </div>
-        <div class="relative aspect-square overflow-hidden bg-mist">
-          <img
-            src={avatarHref}
-            alt={`Retrato de ${portfolio.person.name}`}
-            width="330"
-            height="330"
-            decoding="async"
-            fetchpriority="high"
-            draggable="false"
-            class="pointer-events-none h-full w-full select-none object-cover object-[center_20%]"
-          />
-        </div>
+          <Icon icon={ArrowDown01Icon} class="h-4 w-4" strokeWidth={2} />
+          Ver proyectos
+        </a>
+        <a
+          href={resumeHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="pressable inline-flex min-h-11 items-center gap-2 border border-hero-foreground/45 bg-hero-background/30 px-5 py-2.5 text-sm font-bold text-hero-foreground transition-colors duration-150 hover:border-hero-foreground hover:bg-hero-foreground hover:text-hero-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-hero-foreground"
+        >
+          <Icon icon={DocumentAttachmentIcon} class="h-4 w-4" strokeWidth={2} />
+          Descargar CV
+        </a>
       </div>
     </div>
 
