@@ -28,6 +28,7 @@ export function buildPersonJsonLd(origin: string): Record<string, unknown> {
     name: portfolio.person.name,
     email: portfolio.contact.email,
     url: absoluteUrl(origin, withBase("")),
+    image: absoluteUrl(origin, withBase(portfolio.person.avatarPath)),
     sameAs: [portfolio.person.github, portfolio.person.linkedin],
     description: DEFAULT_SITE_DESCRIPTION,
     jobTitle: portfolio.person.title,

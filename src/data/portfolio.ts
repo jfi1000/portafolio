@@ -30,6 +30,7 @@ export const portfolio = {
     tagline:
       "Más de 10 años construyendo, operando y asegurando sistemas para el sector público y educativo.",
     location: "Xalapa, Veracruz",
+    avatarPath: "avatar.webp",
     resumePath: "cv/CV_Jose_Luis_Farias.pdf",
     linkedin: "https://www.linkedin.com/in/jos%C3%A9-luis-far%C3%ADas/",
     github: "https://github.com/jfi1000",
@@ -45,8 +46,8 @@ export const portfolio = {
   hero: {
     stats: [
       { value: "+10", label: "años de experiencia" },
-      { value: "+30", label: "programadores coordinados" },
-      { value: "+10", label: "productos entregados" },
+      { value: "+3", label: "instituciones con sistemas en operación" },
+      { value: "+4", label: "sitios e infra en producción" },
     ],
   },
   about: {
