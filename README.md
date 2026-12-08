@@ -1,4 +1,4 @@
-# Portafolio — José Luis Farías Izaguirre
+# Portafolio — José Luis Farías
 
 Sitio personal estático construido con **Astro**, **Tailwind CSS** y **React** (islas + Framer Motion). Reemplaza el WordPress en `https://softcompany.online/portafoliojf/`.
 
@@ -120,4 +120,4 @@ rsync -a --delete dist/ /ruta/a/public_html/portafoliojf/
 
 ## Licencia
 
-MIT. Incluye aviso de copyright de José Luis Farías Izaguirre y de Rishikesh S por la plantilla de origen.
+MIT. Incluye aviso de copyright de José Luis Farías y de Rishikesh S por la plantilla de origen.

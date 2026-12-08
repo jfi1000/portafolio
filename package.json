@@ -1,9 +1,9 @@
 {
   "name": "portafolio-jf",
   "version": "1.0.0",
-  "description": "Portafolio personal de José Luis Farías Izaguirre — Astro + Tailwind + React",
+  "description": "Portafolio personal de José Luis Farías — Astro + Tailwind + React",
   "license": "MIT",
-  "author": "José Luis Farías Izaguirre",
+  "author": "José Luis Farías",
   "type": "module",
   "scripts": {
     "dev": "astro dev",

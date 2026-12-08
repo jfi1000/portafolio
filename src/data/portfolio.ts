@@ -16,14 +16,14 @@ export type Project = {
 
 export const portfolio = {
   site: {
-    title: "José Luis Farías Izaguirre | Portafolio",
+    title: "José Luis Farías | Portafolio",
     description:
       "Líder Técnico de Sistemas e Infraestructura y Desarrollador Full Stack. Más de 10 años construyendo, operando y asegurando sistemas para el sector público y educativo.",
     locale: "es_MX",
     ogImage: "og.png",
   },
   person: {
-    name: "José Luis Farías Izaguirre",
+    name: "José Luis Farías",
     shortName: "JF",
     title:
       "Líder Técnico de Sistemas e Infraestructura | Desarrollador Full Stack",
