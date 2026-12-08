@@ -47,7 +47,7 @@ export const portfolio = {
     stats: [
       { value: "+10", label: "años de experiencia" },
       { value: "Full stack", label: "+ liderazgo técnico" },
-      { value: "+3", label: "instituciones con sistemas en operación" },
+      { value: "Proyectos", label: "institucionales y empresariales" },
     ],
   },
   about: {
