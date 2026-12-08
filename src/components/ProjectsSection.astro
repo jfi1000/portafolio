@@ -1,0 +1,39 @@
+---
+import { portfolio } from "@/data/portfolio";
+import SectionHeading from "./SectionHeading.astro";
+import ProjectGrid from "./react/ProjectGrid";
+import { withBase } from "@/lib/seo";
+
+const projects = portfolio.projects.map((project) => ({
+  id: project.id,
+  title: project.title,
+  description: project.description,
+  categories: [...project.categories],
+  tags: [...project.tags],
+  url: "url" in project && project.url ? project.url : undefined,
+  imageUrl: "image" in project && project.image
+    ? withBase(`projects/${project.image}`)
+    : undefined,
+}));
+---
+
+<section
+  id="proyectos"
+  class="scroll-mt-16 bg-background pb-20 pt-12 text-foreground md:pb-28 md:pt-16"
+>
+  <div class="mx-auto max-w-6xl px-6 md:px-8">
+    <div data-reveal>
+      <SectionHeading>Proyectos</SectionHeading>
+    </div>
+
+    <div data-reveal>
+      <p class="mb-10 max-w-2xl text-lg leading-relaxed text-muted-foreground md:text-xl">
+        Selección de sistemas, portales e infraestructura entregados para gobierno, educación y web.
+      </p>
+    </div>
+
+    <div data-reveal>
+      <ProjectGrid client:load filters={portfolio.projectFilters} projects={projects} />
+    </div>
+  </div>
+</section>

@@ -1,0 +1,30 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import GlassHeader from "@/components/GlassHeader.astro";
+import HeroSection from "@/components/HeroSection.astro";
+import AboutSection from "@/components/AboutSection.astro";
+import ExperienceSection from "@/components/ExperienceSection.astro";
+import ProjectsSection from "@/components/ProjectsSection.astro";
+import EducationSection from "@/components/EducationSection.astro";
+import XalapasoftBanner from "@/components/XalapasoftBanner.astro";
+import ContactSection from "@/components/ContactSection.astro";
+import Footer from "@/components/Footer.astro";
+import { buildPersonJsonLd } from "@/lib/seo";
+
+const origin = (Astro.site ?? Astro.url.origin).toString();
+const jsonLd = buildPersonJsonLd(origin);
+---
+
+<Layout jsonLd={jsonLd}>
+  <GlassHeader />
+  <main class="min-h-screen">
+    <HeroSection />
+    <AboutSection />
+    <ExperienceSection />
+    <ProjectsSection />
+    <EducationSection />
+    <XalapasoftBanner />
+    <ContactSection />
+  </main>
+  <Footer />
+</Layout>

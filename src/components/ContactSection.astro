@@ -1,0 +1,72 @@
+---
+import { portfolio } from "@/data/portfolio";
+import SectionHeading from "./SectionHeading.astro";
+import ContactReveal from "./react/ContactReveal";
+import Icon from "./Icon.astro";
+import {
+  GithubIcon,
+  Linkedin01Icon,
+  WhatsappIcon,
+} from "@hugeicons/core-free-icons";
+---
+
+<section id="contacto" class="scroll-mt-16 bg-background pb-20 pt-12 md:pb-28 md:pt-16">
+  <div class="mx-auto max-w-6xl px-6 md:px-8">
+    <div data-reveal>
+      <SectionHeading>Contacto</SectionHeading>
+    </div>
+
+    <div data-reveal>
+      <p class="mb-10 max-w-2xl text-lg leading-relaxed text-muted-foreground md:text-xl">
+        Correo y teléfono se muestran solo al solicitarlo, para reducir el spam de bots.
+      </p>
+    </div>
+
+    <div data-reveal class="space-y-6">
+      <ContactReveal
+        client:visible
+        email={portfolio.contact.email}
+        phone={portfolio.contact.phone}
+      />
+
+      <ul class="grid gap-4 sm:grid-cols-3">
+        <li class="border border-border bg-surface p-5">
+          <p class="text-xs font-black uppercase tracking-wide text-ember">WhatsApp</p>
+          <a
+            href={portfolio.contact.whatsapp.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-3 inline-flex min-h-11 items-center gap-2 text-lg font-bold text-foreground underline decoration-coral underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          >
+            <Icon icon={WhatsappIcon} class="h-5 w-5 text-coral" strokeWidth={2} />
+            {portfolio.contact.whatsapp.display}
+          </a>
+        </li>
+        <li class="border border-border bg-surface p-5">
+          <p class="text-xs font-black uppercase tracking-wide text-ember">LinkedIn</p>
+          <a
+            href={portfolio.person.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-3 inline-flex min-h-11 items-center gap-2 text-lg font-bold text-foreground underline decoration-coral underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          >
+            <Icon icon={Linkedin01Icon} class="h-5 w-5 text-coral" strokeWidth={2} />
+            Perfil
+          </a>
+        </li>
+        <li class="border border-border bg-surface p-5">
+          <p class="text-xs font-black uppercase tracking-wide text-ember">GitHub</p>
+          <a
+            href={portfolio.person.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-3 inline-flex min-h-11 items-center gap-2 text-lg font-bold text-foreground underline decoration-coral underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          >
+            <Icon icon={GithubIcon} class="h-5 w-5 text-coral" strokeWidth={2} />
+            jfi1000
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>

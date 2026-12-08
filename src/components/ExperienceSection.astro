@@ -1,0 +1,36 @@
+---
+import { portfolio } from "@/data/portfolio";
+import TimelineItem from "./TimelineItem.astro";
+import SectionHeading from "./SectionHeading.astro";
+---
+
+<section id="experiencia" class="scroll-mt-16 bg-background pb-12 pt-12 md:pb-16 md:pt-20">
+  <div class="mx-auto max-w-6xl px-6 md:px-8">
+    <div data-reveal>
+      <SectionHeading>Experiencia</SectionHeading>
+    </div>
+    <div data-reveal>
+      <p class="mb-12 max-w-2xl text-lg leading-relaxed text-muted-foreground md:text-xl">
+        Trayectoria reciente a antigua: liderazgo técnico, desarrollo full stack e infraestructura
+        para gobierno, educación y organizaciones privadas.
+      </p>
+    </div>
+    <div>
+      {
+        portfolio.experience.map((job, index) => (
+          <TimelineItem
+            title={job.role}
+            subtitle={`${job.company} · ${job.location}`}
+            date={job.period}
+            isLast={index === portfolio.experience.length - 1}
+            index={index}
+          >
+            <p class="mt-5 text-sm leading-relaxed text-muted-foreground md:text-base">
+              {job.description}
+            </p>
+          </TimelineItem>
+        ))
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,64 @@
+---
+import { portfolio } from "@/data/portfolio";
+import { GithubIcon, Linkedin01Icon } from "@hugeicons/core-free-icons";
+import Icon from "./Icon.astro";
+
+const year = new Date().getFullYear();
+const socials = [
+  {
+    href: portfolio.person.linkedin,
+    label: "LinkedIn",
+    icon: Linkedin01Icon,
+  },
+  {
+    href: portfolio.person.github,
+    label: "GitHub",
+    icon: GithubIcon,
+  },
+];
+---
+
+<footer class="bg-coral py-12 text-ink md:py-16">
+  <div class="mx-auto max-w-6xl px-6 md:px-8">
+    <div
+      class="flex flex-col gap-8 border-t-2 border-ink pt-7 md:flex-row md:items-end md:justify-between"
+    >
+      <div>
+        <p class="font-display text-4xl tracking-[-0.02em] md:text-6xl">
+          {portfolio.person.name}
+        </p>
+        <p class="mt-2 text-sm font-semibold text-ink/80">
+          Hecho con Astro
+        </p>
+        <p class="mt-5 text-xs text-ink/80">
+          &copy; {year} {portfolio.person.name}
+        </p>
+        <p class="mt-2 text-xs text-ink/70">
+          <a
+            href={portfolio.footer.templateUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="underline underline-offset-2 hover:text-ink"
+          >
+            {portfolio.footer.credit}
+          </a>
+        </p>
+      </div>
+      <div class="flex items-center gap-2">
+        {
+          socials.map(({ href, label, icon }) => (
+            <a
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="pressable inline-flex h-11 w-11 items-center justify-center border border-ink/50 text-ink transition-colors duration-150 hover:bg-ink hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink"
+              aria-label={label}
+            >
+              <Icon icon={icon} class="h-4 w-4" strokeWidth={2} />
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+</footer>
