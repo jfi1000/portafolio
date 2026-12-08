@@ -52,11 +52,13 @@ Si un proyecto no tiene imagen, se muestra un placeholder con ícono e inicial.
 
 ### Curriculum (PDF)
 
-Coloca tu PDF en:
+Ruta esperada:
 
 `public/cv/CV_Jose_Luis_Farias.pdf`
 
 El botón «Descargar CV» ya apunta a esa ruta (con el `base` `/portafoliojf`).
+
+En el repo hay un **stub PDF mínimo** (~45 bytes) para que el build y el enlace no fallen. **Sustitúyelo por tu CV real** con el mismo nombre de archivo antes de publicar.
 
 ## Generar el sitio
 
