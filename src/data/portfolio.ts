@@ -52,8 +52,8 @@ export const portfolio = {
   },
   about: {
     paragraphs: [
-      "Como Jefe de Departamento de Sistemas en la Fiscalía General del Estado de Veracruz coordiné a más de 30 programadores y la entrega de más de 10 productos tecnológicos. He desarrollado sistemas para CONALEP Veracruz, la UAM y el Ayuntamiento de Xalapa que siguen en operación.",
-      "Diseño la arquitectura de software, escribo el código y administro los servidores. Mi fortaleza es convertir las necesidades en planes de trabajo ejecutables, coordinar al equipo para cumplirlos y resolver personalmente los problemas técnicos críticos.",
+      "Desarrollador Full Stack con más de 10 años de experiencia en aplicaciones web, bases de datos y sistemas escalables. Me especializo en soluciones de alta calidad, optimización de procesos y reportes útiles para la toma de decisiones.",
+      "He liderado equipos de desarrollo y colaborado en proyectos de impacto institucional y empresarial, entre ellos sistemas para la Fiscalía de Veracruz, CONALEP Veracruz, la UAM y el Ayuntamiento de Xalapa que siguen en operación.",
     ],
     strengths: [
       {
